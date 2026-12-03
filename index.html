@@ -414,6 +414,11 @@ div.credits b{display:block;margin:0 0 10px}
 
 <section id="features"><div class="wrap">
   <span class="kick">Features</span>
+  <article class="feat"><figure class="fig"><div class="frame"><img src="img/nyc.jpg" alt="NYC Restaurant Inspections dashboard with KPIs and a monthly score trend"></div><figcaption><b>Fig. 1</b>The dashboard: scores and grades since 2023, refreshed every Monday.</figcaption></figure>
+    <div><span class="kick">Data engineering · Pipeline</span><h3>The city’s kitchens, <em>graded weekly</em></h3>
+    <p class="dek">An automated pipeline that pulls all 294,000 NYC restaurant-inspection records every Monday, models them in Databricks (Bronze → Silver → Gold with dbt) and feeds a Streamlit dashboard. It’s <strong>incremental and duplicate-proof</strong>, and <strong>data tests guard every build</strong>, so bad rows or a renamed column stop the pipeline before they reach the charts.</p>
+    <div class="pull">“Re-pulled 294,422 rows. Inserted 0.”</div>
+    <div class="credits"><b>Tech stack</b><div class="chips"><span>Python</span><span>SQL</span><span>dbt</span><span>Databricks</span><span>GitHub Actions</span><span>Streamlit</span><span>Plotly</span></div></div><a class="more" href="https://github.com/fan0729/restaurant-inspections-de" target="_blank" rel="noopener">Read on GitHub ↗</a><a class="more" href="https://fan0729.github.io/restaurant-inspections-de/" target="_blank" rel="noopener">Lineage graph ↗</a></div></article>
   <article class="feat"><figure class="fig"><div class="frame"><svg class='thumbsvg' role='img' aria-label='Control and treatment conversion curves with a sample ratio mismatch warning' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'>
 <rect width='640' height='400' fill='#e6ebdb'/>
 <g stroke='#c9d3b8' stroke-width='1'><line x1='60' x2='580' y1='128' y2='128'/><line x1='60' x2='580' y1='191' y2='191'/><line x1='60' x2='580' y1='254' y2='254'/></g>
@@ -427,12 +432,12 @@ div.credits b{display:block;margin:0 0 10px}
 <g transform='translate(400 54)'><rect width='190' height='54' rx='27' fill='#a8441a'/><text x='95' y='24' text-anchor='middle' font-family='DM Sans,system-ui,sans-serif' font-size='13' font-weight='700' fill='#fbf1e6' letter-spacing='1'>SRM DETECTED</text><text x='95' y='42' text-anchor='middle' font-family='DM Sans,system-ui,sans-serif' font-size='13' fill='#fbf1e6'>p = 1e-12</text></g>
 <text x='60' y='70' font-family='DM Sans,system-ui,sans-serif' font-size='13' font-weight='700' letter-spacing='1.5' fill='#5c6246'>CONVERSION LIFT</text>
 <text x='60' y='100' font-family='Fraunces,Georgia,serif' font-size='28' fill='#2c4a2e'>+4.9% → +2.9%</text>
-</svg></div><figcaption><b>Fig. 1</b>Control vs. treatment: the lift shrank once the logging fault was found.</figcaption></figure>
+</svg></div><figcaption><b>Fig. 2</b>Control vs. treatment: the lift shrank once the logging fault was found.</figcaption></figure>
     <div><span class="kick">Exclusive · Experimentation</span><h3>The test that caught <em>its own bug</em></h3>
     <p class="dek">A free-shipping experiment on real H&amp;M orders, and the sample-ratio mismatch hiding inside it.</p>
     <div class="pull">“+4.9% was too good to be true. It was +2.9%.”</div>
     <div class="credits"><b>Tech stack</b><div class="chips"><span>Python</span><span>Hypothesis testing</span><span>Simulation</span></div></div><a class="more" href="https://github.com/fan0729/ab-test-free-shipping-threshold" target="_blank" rel="noopener">Read on GitHub ↗</a></div></article>
-  <article class="feat"><figure class="fig"><div class="frame"><img src="img/landfall.jpg?v=2" alt="Landfall tariff planning screen"></div><figcaption><b>Fig. 2</b>Plan &amp; simulate: country tariff sliders and who to order from next.</figcaption></figure>
+  <article class="feat"><figure class="fig"><div class="frame"><img src="img/landfall.jpg?v=2" alt="Landfall tariff planning screen"></div><figcaption><b>Fig. 3</b>Plan &amp; simulate: country tariff sliders and who to order from next.</figcaption></figure>
     <div><span class="kick">Trade · Team project · MSBA Vibathon 2026</span><h3>Landfall, <em>or what tariffs really cost</em></h3>
     <p class="dek">A web app for small US importers: true landed cost, the cheapest supplier, and whether cash can carry the order. Designed to be <strong>user-friendly</strong>: one click on <strong>“Explain with AI”</strong> turns the numbers into a plain-English summary.</p>
     <div class="credits"><b>Tech stack</b><div class="chips"><span>TypeScript</span><span>React</span><span>Recharts</span><span>Vitest</span><span>Claude API</span><span>Claude Code</span></div></div><a class="more" href="https://katytseng.github.io/msba-hackathon-2026/" target="_blank" rel="noopener">Live app ↗</a><a class="more" href="https://github.com/katytseng/msba-hackathon-2026" target="_blank" rel="noopener">GitHub ↗</a></div></article>
@@ -451,12 +456,12 @@ div.credits b{display:block;margin:0 0 10px}
 <circle cx='590.0' cy='134.4' r='5' fill='#2c4a2e'/>
 <line x1='386' x2='600' y1='300' y2='300' stroke='#d9cbb6'/>
 <text x='386' y='330' font-family='DM Sans,system-ui,sans-serif' font-size='12.5' fill='#8a7d6b'>Prep time</text><text x='592' y='330' text-anchor='end' font-family='DM Sans,system-ui,sans-serif' font-size='14' font-weight='700' fill='#a8441a'>−40%</text>
-</svg></div><figcaption><b>Fig. 3</b>Active designers grew from 2 to 23 of 25 in ten weeks.</figcaption></figure>
+</svg></div><figcaption><b>Fig. 4</b>Active designers grew from 2 to 23 of 25 in ten weeks.</figcaption></figure>
     <div><span class="kick">Product · WTL Design</span><h3>The <em>handbook</em></h3>
     <p class="dek">From research to launch: designers pick materials, find inspiration and build the handbook in one step. <strong>Drag and drop</strong> a material and it’s <strong>automatically sorted</strong> into the right section of the handbook, so there’s no manual organizing. Material selection and the <strong>handbook preview</strong> sit side by side.</p>
     <div class="pull">“Prep time, down 40%.”</div>
     <div class="credits"><b>Tech stack</b><div class="chips"><span>SQL</span><span>Python</span><span>Claude Code</span></div></div></div></article>
-  <article class="feat"><figure class="fig"><div class="frame"><img src="img/app.jpg" alt="Fan’s Personal Matters dashboard"></div><figcaption><b>Fig. 4</b>The internship tracker, with demo data.</figcaption></figure>
+  <article class="feat"><figure class="fig"><div class="frame"><img src="img/app.jpg" alt="Fan’s Personal Matters dashboard"></div><figcaption><b>Fig. 5</b>The internship tracker, with demo data.</figcaption></figure>
     <div><span class="kick">Self-made</span><h3>Personal <em>matters</em></h3>
     <p class="dek">A notes, deadlines, internship-tracker and journal app that syncs across devices through GitHub. Paste a job link or the whole job description, and it fills in the <strong>company, role, location, industry, pay and deadline</strong> on its own.</p>
     <div class="pull">“Paste the whole JD. It fills in the rest.”</div>
