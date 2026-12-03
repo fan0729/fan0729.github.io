@@ -66,7 +66,7 @@ section{padding:96px 0;border-top:1px solid var(--ink)}
 .roles{margin-top:30px}.roles .kick{display:block;margin-bottom:12px;color:var(--soft)}
 .roles em{font-style:italic;font:italic 400 22px/1.5 var(--didone)}
 /* features */
-.feat{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding:72px 0;border-bottom:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding:72px 0;border-bottom:1px solid var(--line)}.feat:last-child{border-bottom:0}
 .feat:nth-child(even){grid-template-columns:1fr 1.25fr}.feat:nth-child(even) .fig{order:2}
 .fig{margin:0}.fig .frame{border:1px solid var(--ink);background:var(--paper2);aspect-ratio:16/10;overflow:hidden}
 .fig .frame img,.fig .frame svg{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
@@ -335,7 +335,7 @@ div.credits b{display:block;margin:0 0 10px}
 .chips span{font:500 13.5px/1 var(--sans);letter-spacing:.02em;color:var(--forest);background:#e6ebdc;border:1px solid #cdd7bf;padding:8px 13px;border-radius:999px}
 .feat .dek strong{font-weight:600;color:var(--forest)}
 </style></head><body id="top">
-<div class="strip"><a href="#top" class="wm"><img src="pinyon-1.svg" alt="Fan Zhang"></a><nav><a href="#letter">Editor’s letter</a><a href="#cv">The CV</a><a href="#features">Features</a><a href="#letters">Letters</a></nav><a class="lock" href="https://fan0729.github.io/classnotes/" title="Fan’s Personal Matters (private)">🔒 Personal matters</a></div>
+<div class="strip"><a href="#top" class="wm"><img src="pinyon-1.svg" alt="Fan Zhang"></a><nav><a href="#letter">Editor’s letter</a><a href="#features">Features</a><a href="#cv">The CV</a><a href="#letters">Letters</a></nav><a class="lock" href="https://fan0729.github.io/classnotes/" title="Fan’s Personal Matters (private)">🔒 Personal matters</a></div>
 <header class="front4">
  <div class="satin"><div class="wrap">
   <div class="issue3 lt"><span>The Analytics Issue</span><span>Los Angeles</span></div>
@@ -388,18 +388,6 @@ div.credits b{display:block;margin:0 0 10px}
     <div><b>An eye for aesthetics</b><span>Fashion, retail and anything beautifully made. Data is beautiful too.</span></div>
     <div><b>From Qingdao</b><span>Born and raised by the sea in Qingdao, China. Now in Los Angeles.</span></div>
   </div></div>
-  </div>
-</div></section>
-<section id="cv"><div class="wrap cv">
-  <div><span class="kick">Résumé</span><h2>The CV</h2><p style="margin-top:22px"><a class="more" href="Fan_Zhang_Resume.pdf" download>Download the PDF ↓</a></p></div>
-  <div>
-    <h3 class="cvh">Professional experience</h3>
-    <div class="job"><img src="img/logos/wtl.png" alt="WTL Design"><div><h4>Product Manager Intern</h4><div class="at">WTL Design · Beijing</div><p>Owned data quality and pricing checks for the material platform, then led an internal handbook tool from research to launch.</p></div><time>May – Jul 2026</time></div>
-    <div class="job"><img src="img/logos/laa.png" alt="Los Angeles Apparel"><div><h4>Business Analyst, Operations &amp; Analytics</h4><div class="at">Los Angeles Apparel · Los Angeles</div><p>Pricing, reporting and controls across operations and finance: ~15% higher unit margin, ~20 hours a month saved, $200K+ in mistaken returns caught.</p></div><time>Mar 2025 – Apr 2026</time></div>
-    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>Research Assistant</h4><div class="at">University of Southern California</div><p>A Python crawler and ETL for rainfall data across 20,000+ U.S. zip codes.</p></div><time>Jul – Aug 2024</time></div>
-    <h3 class="cvh edu">Education</h3>
-    <div class="job"><img src="img/logos/anderson.png" alt="UCLA Anderson"><div><h4>M.S. Business Analytics</h4><div class="at">UCLA Anderson School of Management</div></div><time>Exp. Dec 2027</time></div>
-    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>B.S. Economics and Data Science</h4><div class="at">University of Southern California · GPA 3.86</div></div><time>Dec 2024</time></div>
   </div>
 </div></section>
 <div class="front4b"><div class="wrap"><div class="numbers2"><span class="kick soft">By the numbers</span>
@@ -468,6 +456,18 @@ div.credits b{display:block;margin:0 0 10px}
     <div class="credits"><b>Tech stack</b><div class="chips"><span>JavaScript</span><span>HTML/CSS</span><span>GitHub API</span><span>IndexedDB</span><span>Claude Code</span></div></div><a class="more" href="https://fan0729.github.io/classnotes/">🔒 Open (private)</a></div></article>
 </div></section>
 
+<section id="cv"><div class="wrap cv">
+  <div><span class="kick">Résumé</span><h2>The CV</h2><p style="margin-top:22px"><a class="more" href="Fan_Zhang_Resume.pdf" download>Download the PDF ↓</a></p></div>
+  <div>
+    <h3 class="cvh">Professional experience</h3>
+    <div class="job"><img src="img/logos/wtl.png" alt="WTL Design"><div><h4>Product Manager Intern</h4><div class="at">WTL Design · Beijing</div><p>Owned data quality and pricing checks for the material platform, then led an internal handbook tool from research to launch.</p></div><time>May – Jul 2026</time></div>
+    <div class="job"><img src="img/logos/laa.png" alt="Los Angeles Apparel"><div><h4>Business Analyst, Operations &amp; Analytics</h4><div class="at">Los Angeles Apparel · Los Angeles</div><p>Pricing, reporting and controls across operations and finance: ~15% higher unit margin, ~20 hours a month saved, $200K+ in mistaken returns caught.</p></div><time>Mar 2025 – Apr 2026</time></div>
+    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>Research Assistant</h4><div class="at">University of Southern California</div><p>A Python crawler and ETL for rainfall data across 20,000+ U.S. zip codes.</p></div><time>Jul – Aug 2024</time></div>
+    <h3 class="cvh edu">Education</h3>
+    <div class="job"><img src="img/logos/anderson.png" alt="UCLA Anderson"><div><h4>M.S. Business Analytics</h4><div class="at">UCLA Anderson School of Management</div></div><time>Exp. Dec 2027</time></div>
+    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>B.S. Economics and Data Science</h4><div class="at">University of Southern California · GPA 3.86</div></div><time>Dec 2024</time></div>
+  </div>
+</div></section>
 <section id="letters" class="contact"><div class="wrap">
   <span class="kick">Letters to the editor</span><h2>Let’s talk.</h2>
   <p>I’m looking for Summer 2027 internships in analytics and product.</p>
