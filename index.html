@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fan Zhang · The Analytics Issue</title>
-<meta name="description" content="Fan Zhang, UCLA Anderson MSBA ’27. Data analyst and product specialist. Projects, experience, résumé and contact.">
+<meta name="description" content="Fan Zhang, UCLA Anderson MSBA ’27, seeking Summer 2027 internships in data and product analytics. Projects, experience, résumé and contact.">
 <meta property="og:title" content="Fan Zhang · The Analytics Issue">
 <meta property="og:description" content="UCLA Anderson MSBA ’27. Data analyst and product specialist.">
 <meta property="og:image" content="https://fan0729.github.io/img/og.jpg">
@@ -363,6 +363,13 @@ div.credits b{display:block;margin:0 0 10px}
 #letter .lg2 .facts b{font-size:22px;margin-bottom:4px}
 #letter .lg2 .facts span{font-size:16.5px;line-height:1.5}
 @media (max-width:900px){#letter .lg2 .facts{grid-template-columns:1fr}#letter{padding:56px 0}}
+.seek{display:flex;align-items:center;gap:14px;width:max-content;max-width:calc(100% - 32px);margin:56px auto 0;padding:13px 26px;background:#f4ede1;color:#2b3a2c;text-decoration:none;border-radius:999px;font:500 15px/1.3 var(--sans);letter-spacing:.02em;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.seek em{font-style:normal}.seek b{font-weight:700;color:#b5462a}
+.seek span{font:600 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#6b6152;padding-left:14px;border-left:1px solid #cfc3ae}
+.seek i{width:9px;height:9px;border-radius:50%;background:#3f8f4f;flex:none;box-shadow:0 0 0 0 rgba(63,143,79,.6);animation:seekp 2s infinite}
+@keyframes seekp{70%{box-shadow:0 0 0 9px rgba(63,143,79,0)}100%{box-shadow:0 0 0 0 rgba(63,143,79,0)}}
+.seek+.cbtns{margin-top:26px}
+@media (max-width:600px){.seek{flex-wrap:wrap;justify-content:center;text-align:center;border-radius:18px;font-size:14px}.seek span{border-left:0;padding-left:0;width:100%}}
 </style></head><body id="top">
 <div class="strip"><a href="#top" class="wm"><img src="pinyon-1.svg" alt="Fan Zhang"></a><nav><a href="#letter">Editor’s letter</a><a href="#features">Features</a><a href="#cv">The CV</a><a href="#letters">Letters</a></nav><a class="lock" href="https://fan0729.github.io/classnotes/" title="Fan’s Personal Matters (private)">🔒 Personal matters</a></div>
 <header class="front4">
@@ -393,6 +400,7 @@ div.credits b{display:block;margin:0 0 10px}
     <span class="t-comp">45% data · 30% strategy · 15% AI · 10% aesthetics</span>
     <span class="t-made">• Made in Qingdao •</span>
    </div></div></div>
+  <a class="seek" href="#letters"><i></i><em>Seeking <b>Summer 2027</b> internships</em><span>Data &amp; product analytics</span></a>
   <div class="cbtns"><a href="#features">Projects →</a><a href="Fan_Zhang_Resume.pdf" download>Download résumé ↓</a><a href="https://www.linkedin.com/in/fan-zhang-analyst/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/fan0729" target="_blank" rel="noopener">GitHub ↗</a></div>
  </div></div>
  </header>
@@ -435,7 +443,7 @@ div.credits b{display:block;margin:0 0 10px}
     <div><span class="kick">Data engineering · Pipeline</span><h3>The city’s kitchens, <em>graded weekly</em></h3>
     <p class="dek">An automated pipeline that pulls all 294,000 NYC restaurant-inspection records every Monday, models them in Databricks (Bronze → Silver → Gold with dbt) and feeds a Streamlit dashboard. It’s <strong>incremental and duplicate-proof</strong>, and <strong>data tests guard every build</strong>, so bad rows or a renamed column stop the pipeline before they reach the charts.</p>
     <div class="pull">“Re-pulled 294,422 rows. Inserted 0.”</div>
-    <div class="credits"><b>Tech stack</b><div class="chips"><span>Python</span><span>SQL</span><span>dbt</span><span>Databricks</span><span>GitHub Actions</span><span>Streamlit</span><span>Plotly</span></div></div><a class="more" href="https://github.com/fan0729/restaurant-inspections-de" target="_blank" rel="noopener">Read on GitHub ↗</a><a class="more" href="https://fan0729.github.io/restaurant-inspections-de/" target="_blank" rel="noopener">Lineage graph ↗</a></div></article>
+    <div class="credits"><b>Tech stack</b><div class="chips"><span>Python</span><span>SQL</span><span>dbt</span><span>Databricks</span><span>GitHub Actions</span><span>Streamlit</span><span>Plotly</span></div></div><a class="more" href="https://restaurant-inspections-de.streamlit.app/" target="_blank" rel="noopener">Open the live app ↗</a><a class="more" href="https://github.com/fan0729/restaurant-inspections-de" target="_blank" rel="noopener">Read on GitHub ↗</a><a class="more" href="https://fan0729.github.io/restaurant-inspections-de/" target="_blank" rel="noopener">Lineage graph ↗</a></div></article>
   <article class="feat"><figure class="fig"><div class="frame"><svg class='thumbsvg' role='img' aria-label='Control and treatment conversion curves with a sample ratio mismatch warning' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'>
 <rect width='640' height='400' fill='#e6ebdb'/>
 <g stroke='#c9d3b8' stroke-width='1'><line x1='60' x2='580' y1='128' y2='128'/><line x1='60' x2='580' y1='191' y2='191'/><line x1='60' x2='580' y1='254' y2='254'/></g>
