@@ -378,6 +378,13 @@ div.credits b{display:block;margin:0 0 10px}
 .job .wins .wt{display:block;font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#1c1a17;margin-bottom:3px}
 .job .wins strong,.job .also strong{font-weight:700;color:#2b3a2c}
 .job .also{margin:4px 0 0!important;padding-top:12px;border-top:1px dashed var(--line)}
+.cvedu{margin-top:56px}
+@media (min-width:901px){.cv>div:first-child{position:sticky;top:110px;align-self:start}}
+.cvedu .job{grid-template-columns:44px 1fr;gap:6px 16px}
+.cvedu .job img{width:44px;height:44px}
+.cvedu .job h4{font-size:21px}
+.cvedu .job time{grid-column:2;grid-row:auto}
+.cvedu .job:last-child{border-bottom:0}
 </style></head><body id="top">
 <div class="strip"><a href="#top" class="wm"><img src="pinyon-1.svg" alt="Fan Zhang"></a><nav><a href="#letter">Editor’s letter</a><a href="#features">Features</a><a href="#cv">The CV</a><a href="#letters">Letters</a></nav><a class="lock" href="https://fan0729.github.io/classnotes/" title="Fan’s Personal Matters (private)">🔒 Personal matters</a></div>
 <header class="front4">
@@ -502,15 +509,17 @@ div.credits b{display:block;margin:0 0 10px}
 </div></section>
 
 <section id="cv"><div class="wrap cv">
-  <div><span class="kick">Résumé</span><h2>The CV</h2><p style="margin-top:22px"><a class="more" href="Fan_Zhang_Resume.pdf" download>Download the PDF ↓</a></p></div>
+  <div><span class="kick">Résumé</span><h2>The CV</h2><p style="margin-top:22px"><a class="more" href="Fan_Zhang_Resume.pdf" download>Download the PDF ↓</a></p>
+  <div class="cvedu">
+    <h3 class="cvh">Education</h3>
+    <div class="job"><img src="img/logos/anderson.png" alt="UCLA Anderson"><div><h4>M.S. Business Analytics</h4><div class="at">UCLA Anderson School of Management</div></div><time>Exp. Dec 2027</time></div>
+    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>B.S. Economics and Data Science</h4><div class="at">University of Southern California · GPA 3.86</div></div><time>Dec 2024</time></div>
+  </div></div>
   <div>
     <h3 class="cvh">Professional experience</h3>
     <div class="job"><img src="img/logos/wtl.png" alt="WTL Design"><div><h4>Product Manager Intern</h4><div class="at">WTL Design · Beijing</div><ol class="wins"><li><span class="wt">Material system turnaround</span>Led product decisions to rebuild an internal material system designers weren’t using: new search and filtering, clean data and feedback loops. Adoption grew from <strong>2 to 23 of 25 designers</strong>.</li><li><span class="wt">Online material handbook</span>Led an AI-assisted handbook tool from user research to deployment, building with Claude Code and releasing with engineer support. <strong>Cut prep time 40%</strong> (2 hrs → 1.2 hrs).</li><li><span class="wt">Supplier portal and pricing check</span>Launched a supplier self-service portal that took <strong>161 items from 9 suppliers</strong> into review in two weeks. Wrote SQL that flagged <strong>63 overpriced and 39 underpriced items</strong>, which were then corrected or delisted.</li></ol><p class="also">Analyzed <strong>4,043 procurement contracts</strong> and parsed <strong>2,246 quotation files</strong> into <strong>138 model-to-project links</strong>, so designers can see where a material was used before.</p><a class="site" href="https://wtldesign.com/" target="_blank" rel="noopener">Visit WTL Design ↗</a></div><time>May – Jul 2026</time></div>
     <div class="job"><img src="img/logos/laa.png" alt="Los Angeles Apparel"><div><h4>Business Analyst, Operations &amp; Analytics</h4><div class="at">Los Angeles Apparel · Los Angeles</div><p>Pricing, reporting and controls across operations and finance: ~15% higher unit margin, ~20 hours a month saved, $200K+ in mistaken returns caught.</p><a class="site" href="https://losangelesapparel.net/" target="_blank" rel="noopener">Visit Los Angeles Apparel ↗</a></div><time>Mar 2025 – Apr 2026</time></div>
     <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>Research Assistant</h4><div class="at">University of Southern California</div><p>A Python crawler and ETL for rainfall data across 20,000+ U.S. zip codes.</p></div><time>Jul – Aug 2024</time></div>
-    <h3 class="cvh edu">Education</h3>
-    <div class="job"><img src="img/logos/anderson.png" alt="UCLA Anderson"><div><h4>M.S. Business Analytics</h4><div class="at">UCLA Anderson School of Management</div></div><time>Exp. Dec 2027</time></div>
-    <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>B.S. Economics and Data Science</h4><div class="at">University of Southern California · GPA 3.86</div></div><time>Dec 2024</time></div>
   </div>
 </div></section>
 <section id="letters" class="contact"><div class="wrap">
