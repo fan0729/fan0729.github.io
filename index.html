@@ -372,12 +372,12 @@ div.credits b{display:block;margin:0 0 10px}
 @media (max-width:600px){.seek{flex-wrap:wrap;justify-content:center;text-align:center;border-radius:18px;font-size:14px}.seek span{border-left:0;padding-left:0;width:100%}}
 .job .site{display:inline-block;margin-top:12px;padding:8px 14px;font:600 10.5px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink,#1c1a17);text-decoration:none;border:1px solid currentColor;transition:background .2s,color .2s}
 .job .site:hover{background:#2b3a2c;color:#f4ede1;border-color:#2b3a2c}
-.job .fl2{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;margin-top:2px}
-.job .fl2 b{display:block;font:600 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#b5462a;margin-bottom:6px}
-.job .fl2 ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.5;color:var(--soft)}
-.job .fl2 li{margin:0 0 4px;padding-left:2px}
-.job .fl2 li::marker{font:600 13px var(--sans);color:#6b6152}
-@media (max-width:700px){.job .fl2{grid-template-columns:1fr}}
+.job .wins{margin:4px 0 0;padding-left:1.4em;font-size:17px;line-height:1.55;color:var(--soft)}
+.job .wins li{margin:0 0 14px;padding-left:4px}
+.job .wins li::marker{font:600 13px var(--sans);color:#b5462a}
+.job .wins .wt{display:block;font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#1c1a17;margin-bottom:3px}
+.job .wins strong,.job .also strong{font-weight:700;color:#2b3a2c}
+.job .also{margin:4px 0 0!important;padding-top:12px;border-top:1px dashed var(--line)}
 </style></head><body id="top">
 <div class="strip"><a href="#top" class="wm"><img src="pinyon-1.svg" alt="Fan Zhang"></a><nav><a href="#letter">Editor’s letter</a><a href="#features">Features</a><a href="#cv">The CV</a><a href="#letters">Letters</a></nav><a class="lock" href="https://fan0729.github.io/classnotes/" title="Fan’s Personal Matters (private)">🔒 Personal matters</a></div>
 <header class="front4">
@@ -505,7 +505,7 @@ div.credits b{display:block;margin:0 0 10px}
   <div><span class="kick">Résumé</span><h2>The CV</h2><p style="margin-top:22px"><a class="more" href="Fan_Zhang_Resume.pdf" download>Download the PDF ↓</a></p></div>
   <div>
     <h3 class="cvh">Professional experience</h3>
-    <div class="job"><img src="img/logos/wtl.png" alt="WTL Design"><div><h4>Product Manager Intern</h4><div class="at">WTL Design · Beijing</div><div class="fl2"><div><b>Fixed</b><ol><li>200+ wrong origins, with zero wrong edits</li><li>10+ unit errors</li><li>102 mispriced supplier items (63 over, 39 under)</li></ol></div><div><b>Launched</b><ol><li>A data guardrail on all 9 entry points</li><li>A lookup of products from past projects (2,246 quotes → 138 matches)</li><li>The handbook tool, cutting prep time 40%</li></ol></div></div><a class="site" href="https://wtldesign.com/" target="_blank" rel="noopener">Visit WTL Design ↗</a></div><time>May – Jul 2026</time></div>
+    <div class="job"><img src="img/logos/wtl.png" alt="WTL Design"><div><h4>Product Manager Intern</h4><div class="at">WTL Design · Beijing</div><ol class="wins"><li><span class="wt">Material system turnaround</span>Led product decisions to rebuild an internal material system designers weren’t using: new search and filtering, clean data and feedback loops. Adoption grew from <strong>2 to 23 of 25 designers</strong>.</li><li><span class="wt">Online material handbook</span>Led an AI-assisted handbook tool from user research to deployment, building with Claude Code and releasing with engineer support. <strong>Cut prep time 40%</strong> (2 hrs → 1.2 hrs).</li><li><span class="wt">Supplier portal and pricing check</span>Launched a supplier self-service portal that took <strong>161 items from 9 suppliers</strong> into review in two weeks. Wrote SQL that flagged <strong>63 overpriced and 39 underpriced items</strong>, which were then corrected or delisted.</li></ol><p class="also">Analyzed <strong>4,043 procurement contracts</strong> and parsed <strong>2,246 quotation files</strong> into <strong>138 model-to-project links</strong>, so designers can see where a material was used before.</p><a class="site" href="https://wtldesign.com/" target="_blank" rel="noopener">Visit WTL Design ↗</a></div><time>May – Jul 2026</time></div>
     <div class="job"><img src="img/logos/laa.png" alt="Los Angeles Apparel"><div><h4>Business Analyst, Operations &amp; Analytics</h4><div class="at">Los Angeles Apparel · Los Angeles</div><p>Pricing, reporting and controls across operations and finance: ~15% higher unit margin, ~20 hours a month saved, $200K+ in mistaken returns caught.</p><a class="site" href="https://losangelesapparel.net/" target="_blank" rel="noopener">Visit Los Angeles Apparel ↗</a></div><time>Mar 2025 – Apr 2026</time></div>
     <div class="job"><img src="img/logos/usc.png" alt="USC"><div><h4>Research Assistant</h4><div class="at">University of Southern California</div><p>A Python crawler and ETL for rainfall data across 20,000+ U.S. zip codes.</p></div><time>Jul – Aug 2024</time></div>
     <h3 class="cvh edu">Education</h3>
